@@ -1,6 +1,8 @@
 ## 🗞 Banner 
 ![Banner](img/banner.jpg)
 
+I’m a self-taught developer who enjoys building projects and figuring out how things work under the hood. I’ve spent years working on large projects independently, taking ideas from the initial concept through to the infrastructure, software and systems needed to make them work. I enjoy solving difficult problems, learning through experimentation.
+
 ## 🗂️ 𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀
 <table>
   <tr>
