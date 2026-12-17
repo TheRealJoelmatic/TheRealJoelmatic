@@ -45,6 +45,13 @@ I’m a self-taught developer who enjoys building projects and figuring out how 
   </tr>
 </table>
 
+## Selected Open Source Contributions
+
+- **[Eglantine — Mario Kart World LAN Play support](https://github.com/Eglantine-Community/Eglantine/pull/552)** · Merged  
+  Enabled LAN play between the emulator and a physical Nintendo Switch 2.
+  Verified that both could discover the same lobby, connect, and play together.
+  
+
 # 📊 𝗚𝗶𝘁𝗛𝘂𝗯 𝗦𝘁𝗮𝘁𝘀:
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=TheRealJoelmatic&show_icons=true&theme=github_dark)
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=TheRealJoelmatic&theme=github_dark)
